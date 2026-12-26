@@ -1,9 +1,0 @@
-# Allowlist. The repo root is $HOME (git-dir: ~/.dotfiles), so everything is
-# ignored except what is listed here. Fail-safe by direction: anything new that
-# pi writes into ~/.pi stays ignored unless deliberately allowed.
-
-/*
-
-!/.gitignore
-!/.dotfiles.d/
-!/README.md

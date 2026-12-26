@@ -1,7 +1,7 @@
 # dotfiles
 
-pi and vim config. The repo root is `$HOME`; `.gitignore` is an allowlist, so
-only the files it names are tracked.
+pi and vim config. The repo root is `$HOME`; untracked files are hidden from
+`status`, so only files you explicitly `add` show up.
 
     git-dir:   ~/.dotfiles    (bare, this repo)
     work-tree: $HOME
@@ -19,6 +19,7 @@ No symlinks: pi rewrites its own config files, which silently breaks them.
 ```bash
 git clone --bare git@github.com:andr462c/.dotfiles.git ~/.dotfiles
 alias dotfiles='/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
+dotfiles config status.showUntrackedFiles no
 # Resolve conflicts
 dotfiles checkout
 ```
